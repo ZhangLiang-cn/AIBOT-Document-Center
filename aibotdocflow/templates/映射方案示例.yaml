@@ -1,0 +1,19 @@
+version: 2
+template_type: xlsx
+template_schema: 用实际plan生成
+template_sha256: 用实际plan生成
+instructions: 此文件仅展示结构，不可直接用于执行。
+mappings:
+  - target: 表单!B1
+    label: 项目名称
+    type: cell
+    source_anchor: 表单!A1
+    side: left
+    status: review
+    confidence: 0.92
+    source_field: 项目名称
+    source_evidence: 第1页/第3行
+    source_value: 示例项目
+    approved: false
+    candidates: []
+sources: []
