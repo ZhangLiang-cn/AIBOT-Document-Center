@@ -63,3 +63,12 @@
 [www.aibotcn.com](https://www.aibotcn.com) · [www.sosoos.com](https://www.sosoos.com) · [www.ailnc.com](https://www.ailnc.com)
 
 [X · AIBOT｜研发与探索 @J4pFj](https://x.com/search?q=AIBOT%7C%E7%A0%94%E5%8F%91%E4%B8%8E%E6%8E%A2%E7%B4%A2%20%40J4pFj) · [GitHub 项目主页](https://github.com/ZhangLiang-cn?tab=repositories)
+
+---
+
+## 联系作者
+
+**张亮｜AIBOT · 研发与探索**  
+邮箱：[lightzhangpro@gmail.com](mailto:lightzhangpro@gmail.com)
+
+如有项目使用问题、功能建议、技术交流或合作需求，可通过邮件联系；项目相关问题也可优先提交至本仓库 Issues。
